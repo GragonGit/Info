@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Info (Impressum & Datenschutz)",
+    "repo": "GragonGit/Info",
+    "live": "https://gragongit.github.io/Info/",
+    "section": "general sections 1–5, 7–9"
+  },
+  {
+    "name": "Homepage",
+    "repo": "GragonGit/Homepage",
+    "live": "https://gragongit.github.io/Homepage/",
+    "section": "6. Meine Projekte › Homepage"
+  },
+  {
+    "name": "Simply Ranked",
+    "repo": "GragonGit/Simply-Ranked",
+    "live": "https://gragongit.github.io/Simply-Ranked/",
+    "section": "6. Meine Projekte › Simply Ranked"
+  },
+  {
+    "name": "Simply Kanban",
+    "repo": "GragonGit/Simply-Kanban",
+    "live": "https://gragongit.github.io/Simply-Kanban/",
+    "section": "6. Meine Projekte › Simply Kanban"
+  }
+]
