@@ -1,0 +1,73 @@
+:root {
+  --circleSize: 10%;
+  --backgroundSize: 70px;
+  --circleColor: rgba(0, 0, 0, 0.07);
+
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  text-wrap: balance;
+
+  background-image: radial-gradient(var(--circleColor) var(--circleSize), transparent var(--circleSize));
+  background-size: var(--backgroundSize) var(--backgroundSize);
+
+  animation: bgMove 30s linear infinite;
+}
+
+body {
+  --padding-inline: 2rem;
+  --content-max-width: 100ch;
+
+  display: grid;
+  grid-template-columns: [padding-start] minmax(var(--padding-inline), 1fr) [content-start] min(100% - var(--padding-inline) * 2, var(--content-max-width)) [content-end] minmax(var(--padding-inline), 1fr) [padding-end];
+}
+
+body>* {
+  grid-column: content;
+  margin: 0;
+  padding: 3rem 0;
+}
+
+h1,
+h2,
+h3,
+p,
+ul {
+  width: fit-content;
+  background-color: white;
+  box-shadow: 0 0 20px 15px white;
+}
+
+#datenschutz {
+  margin-top: 4rem;
+}
+
+h1 {
+  font-size: xx-large;
+}
+
+h2 {
+  font-size: x-large;
+}
+
+h3 {
+  font-size: larger;
+}
+
+address {
+  font-style: normal;
+}
+
+@keyframes bgMove {
+  0% {
+    background-position: 0 0;
+  }
+
+  100% {
+    background-position: calc(var(--backgroundSize) * 3) calc(var(--backgroundSize) * 2);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    animation: none;
+  }
+}
